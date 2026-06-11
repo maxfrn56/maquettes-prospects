@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="La Tantina de Burgos - Restaurant basque authentique à Biarritz. Découvrez notre cuisine traditionnelle et nos spécialités basques.">
+    <title>La Tantina de Burgos | Restaurant Basque à Biarritz</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        basque: {
+                            red: '#D32F2F',
+                            green: '#2E7D32',
+                            dark: '#1A1A1A',
+                            cream: '#FFF8E1'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500;600&display=swap');
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+        }
+        
+        h1, h2, h3 {
+            font-family: 'Playfair Display', serif;
+        }
+        
+        .hero-gradient {
+            background: linear-gradient(135deg, rgba(211, 47, 47, 0.9) 0%, rgba(46, 125, 50, 0.9) 100%);
+        }
+        
+        .scroll-smooth {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+<body class="scroll-smooth">
+    
+    <!-- Navigation -->
+    <nav class="fixed w-full bg-white shadow-md z-50">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex items-center">
+                    <h1 class="text-2xl font-bold text-basque-red">La Tantina de Burgos</h1>
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#accueil" class="text-gray-700 hover:text-basque-red transition">Accueil</a>
+                    <a href="#restaurant" class="text-gray-700 hover:text-basque-red transition">Notre Restaurant</a>
+                    <a href="#specialites" class="text-gray-700 hover:text-basque-red transition">Spécialités</a>
+                    <a href="#contact" class="text-gray-700 hover:text-basque-red transition">Contact</a>
+                </div>
+                <a href="tel:0559232447" class="hidden md:block bg-basque-red text-white px-6 py-2 rounded-full hover:bg-red-700 transition">
+                    Réserver
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="accueil" class="relative h-screen flex items-center justify-center overflow-hidden pt-20">
+        <div class="absolute inset-0 bg-gradient-to-br from-basque-red/20 to-basque-green/20"></div>
+        <div class="absolute inset-0 hero-gradient"></div>
+        
+        <div class="relative z-10 text-center text-white px-4 max-w-4xl mx-auto">
+            <h2 class="text-5xl md:text-7xl font-bold mb-6 animate-fade-in">
+                Bienvenue à La Tantina de Burgos
+            </h2>
+            <p class="text-xl md:text-2xl mb-8 font-light">
+                Découvrez l'authenticité de la cuisine basque au cœur de Biarritz
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="#specialites" class="bg-white text-basque-red px-8 py-4 rounded-full font-semibold hover:bg-basque-cream transition text-lg">
+                    Découvrir notre carte
+                </a>
+                <a href="tel:0559232447" class="border-2 border-white text-white px-8 py-4 rounded-full font-semibold hover:bg-white hover:text-basque-red transition text-lg">
+                    05 59 23 24 47
+                </a>
+            </div>
+        </div>
+        
+        <div class="absolute bottom-10 left-1/2 transform -translate-x-1/2 animate-bounce">
+            <a href="#restaurant" class="text-white text-4xl">↓</a>
+        </div>
+    </section>
+
+    <!-- Restaurant Section -->
+    <section id="restaurant" class="py-20 bg-white">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-6xl mx-auto">
+                <div class="text-center mb-16">
+                    <h2 class="text-4xl md:text-5xl font-bold text-basque-dark mb-4">Notre Restaurant</h2>
+                    <div class="w-24 h-1 bg-basque-red mx-auto mb-6"></div>
+                    <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                        Une expérience culinaire authentique dans une ambiance chaleureuse et conviviale
+                    </p>
+                </div>
+                
+                <div class="grid md:grid-cols-2 gap-12 items-center">
+                    <div class="space-y-6">
+                        <h3 class="text-3xl font-bold text-basque-red">L'art de la gastronomie basque</h3>
+                        <p class="text-gray-700 leading-relaxed">
+                            Nichée au cœur de Biarritz, La Tantina de Burgos vous invite à un voyage gustatif inoubliable. 
+                            Notre restaurant célèbre les traditions culinaires du Pays Basque avec passion et authenticité.
+                        </p>
+                        <p class="text-gray-700 leading-relaxed">
+                            Chaque plat est préparé avec soin, utilisant des produits frais et locaux, 
+                            pour vous offrir une expérience gastronomique qui honore notre héritage culinaire.
+                        </p>
+                        <div class="flex items-center space-x-4 pt-4">
+                            <div class="flex items-center">
+                                <svg class="w-6 h-6 text-basque-green mr-2" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                                </svg>
+                                <span class="text-gray-700">Produits locaux</span>
+                            </div>
+                            <div class="flex items-center">
+                                <svg class="w-6 h-6 text-basque-green mr-2" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                                </svg>
+                                <span class="text-gray-700">Cuisine traditionnelle</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="relative">
+                        <div class="bg-gradient-to-br from-basque-red to-basque-green p-1 rounded-2xl">
+                            <div class="bg-basque-cream p-8 rounded-2xl">
+                                <div class="space-y-6">
+                                    <div class="flex items-start">
+                                        <div class="bg-basque-red text-white w-12 h-12 rounded-full flex items-center justify-center flex-shrink-0 mr-4">
+                                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                            </svg>
+                                        </div>
+                                        <div>
+                                            <h4 class="font-semibold text-lg text-basque-dark mb-1">Horaires flexibles</h4>
+                                            <p class="text-gray-600">Service midi et soir pour votre confort</p>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="flex items-start">
+                                        <div class="bg-basque-green text-white w-12 h-12 rounded-full flex items-center justify-center flex-shrink-0 mr-4">
+                                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"/>
+                                            </svg>
+                                        </div>
+                                        <div>
+                                            <h4 class="font-semibold text-lg text-basque-dark mb-1">Ambiance conviviale</h4>
+                                            <p class="text-gray-600">Parfait pour vos repas en famille ou entre amis</p>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="flex items-start">
+                                        <div class="bg-basque-red text-white w-12 h-12 rounded-full flex items-center justify-center flex-shrink-0 mr-4">
+                                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z"/>
+                                            </svg>
+                                        </div>
+                                        <div>
+                                            <h4 class="font-semibold text-lg text-basque-dark mb-1">Excellence garantie</h4>
+                                            <p class="text-gray-600">Des saveurs authentiques dans chaque assiette</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Specialités Section -->
+    <section id="specialites" class="py-20 bg-basque-cream">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-6xl mx-auto">
+                <div class="text-center mb-16">
+                    <h2 class="text-4xl md:text-5xl font-bold text-basque-dark mb-4">Nos Spécialités</h2>
+                    <div class="w-24 h-1 bg-basque-green mx-auto mb-6"></div>
+                    <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                        Des plats traditionnels basques préparés avec passion
+                    </p>
+                </div>
+                
+                <div class="grid md:grid-cols-3 gap-8">
+                    <!-- Spécialité 1 -->
+                    <div class="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2">
+                        <div class="h-48 bg-gradient-to-br from-basque-red to-red-700 flex items-center justify-center">
+                            <svg class="w-24 h-24 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/>
+                            </svg>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-2xl font-bold text-basque-dark mb-3">Pintxos Maison</h3>
+                            <p class="text-gray-600 mb-4">
+                                Découvrez notre sélection de pintxos authentiques, préparés quotidiennement avec des ingrédients frais et locaux.
+                            </p>
+                            <div class="flex items-center text-basque-red font-semibold">
+                                <span>Incontournable</span>
+                                <svg class="w-5 h-5 ml-2" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" clip-rule="evenodd"/>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Spécialité 2 -->
+                    <div class="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2">
+                        <div class="h-48 bg-gradient-to-br from-basque-green to-green-700 flex items-center justify-center">
+                            <svg class="w-24 h-24 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z"/>
+                            </svg>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-2xl font-bold text-basque-dark mb-3">Plats Traditionnels</h3>
+                            <p class="text-gray-600 mb-4">
+                                Axoa, marmitako, piperade... Savourez les grands classiques de la gastronomie basque dans leur version la plus authentique.
+                            </p>
+                            <div class="flex items-center text-basque-green font-semibold">
+                                <span>Tradition</span>
+                                <svg class="w-5 h-5 ml-2" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" clip-rule="evenodd"/>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Spécialité 3 -->
+                    <div class="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2">
+                        <div class="h-48 bg-gradient-to-br from-basque-red to-basque-green flex items-center justify-center">
+                            <svg class="w-24 h-24 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"/>
+                            </svg>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-2xl font-bold text-basque-dark mb-3">Desserts Gourmands</h3>
+                            <p class="text-gray-600 mb-4">
+                                Gâteau basque, touron, et autres douceurs pour terminer votre repas en beauté. Le parfait accord sucré-salé.
+                            </p>
+                            <div class="flex items-center text-basque-red font-semibold">
+                                <span>Gourmandise</span>
+                                <svg class="w-5 h-5 ml-2" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" clip-rule="evenodd"/>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Confiance Section -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-6xl mx-auto">
+                <div class="text-center mb-16">
+                    <h2 class="text-4xl md:text-5xl font-bold text-basque-dark mb-4">Pourquoi Nous Choisir</h2>
+                    <div class="w-24 h-1 bg-basque-red mx-auto mb-6"></div>
+                </div>
+                
+                <div class="grid md:grid-cols-4 gap-8 text-center">
+                    <div class="p-6">
+                        <div class="bg-basque-cream w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <svg class="w-10 h-10 text-basque-red" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-bold text-basque-dark mb-2">Qualité</h3>
+                        <p class="text-gray-600">Produits frais et locaux sélectionnés avec soin</p>
+                    </div>
+                    
+                    <div class="p-6">
+                        <div class="bg-basque-cream w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <svg class="w-10 h-10 text-basque-green" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14.828 14.828a4 4 0 01-5.656 0M9 10h.01M15 10h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-bold text-basque-dark mb-2">Convivialité</h3>
+                        <p class="text-gray-600">Accueil chaleureux dans une ambiance familiale</p>
+                    </div>
+                    
+                    <div class="p-6">
+                        <div class="bg-basque-cream w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <svg class="w-10 h-10 text-basque-red" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-bold text-basque-dark mb-2">Expérience</h3>
+                        <p class="text-gray-600">Savoir-faire traditionnel transmis avec passion</p>
+                    </div>
+                    
+                    <div class="p-6">
+                        <div class="bg-basque-cream w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <svg class="w-10 h-10 text-basque-green" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-bold text-basque-dark mb-2">Localisation</h3>
+                        <p class="text-gray-600">Au cœur de Biarritz, facile d'accès</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-gradient-to-br from-basque-red to-basque-green">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-4xl mx-auto">
+                <div class="text-center text-white mb-12">
+                    <h2 class="text-4xl md:text-5xl font-bold mb-4">Réservez Votre Table</h2>
+                    <div class="w-24 h-1 bg-white mx-auto mb-6"></div>
+                    <p class="text-xl">
+                        Venez découvrir l'authenticité de notre cuisine basque
+                    </p>
+                </div>
+                
+                <div class="bg-white rounded-2xl shadow-2xl p-8 md:p-12">
+                    <div class="grid md:grid-cols-2 gap-8">
+                        <div>
+                            <h3 class="text-2xl font-bold text-basque-dark mb-6">Coordonnées</h3>
+                            
+                            <div class="space-y-4">
+                                <div class="flex items-start">
+                                    <div class="bg-basque-red text-white w-12 h-12 rounded-full flex items-center justify-center flex-shrink-0 mr-4">
+                                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
+                                        </svg>
+                                    </div>
+                                    <div>
+                                        <h4 class="font-semibold text-basque-dark mb-1">Téléphone</h4>
+                                        <a href="tel:0559232447" class="text-basque-red text-lg font-semibold hover:underline">05 59 23 24 47</a>
+                                    </div>
+                                </div>
+                                
+                                <div class="flex items-start">
+                                    <div class="bg-basque-green text-white w-12 h-12 rounded-full flex items-center justify-center flex-shrink-0 mr-4">
+                                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+                                        </svg>
+                                    </div>
+                                    <div>
+                                        <h4 class="font-semibold text-basque-dark mb-1">Email</h4>
+                                        <a href="mailto:contact@valentinbedague.com" class="text-basque-green hover:underline break-all">contact@valentinbedague.com</a>
+                                    </div>
+                                </div>
+                                
+                                <div class="flex items-start">
+                                    <div class="bg-basque-red text-white w-12 h-12 rounded-full flex items-center justify-center flex-shrink-0 mr-4">
+                                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
+                                        </svg>
+                                    </div>
+                                    <div>
+                                        <h4 class="font-semibold text-basque-dark mb-1">Adresse</h4>
+                                        <p class="text-gray-600">Biarritz<br>Pays Basque</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <h3 class="text-2xl font-bold text-basque-dark mb-6">Horaires d'ouverture</h3>
+                            <div class="space-y-3 mb-8">
+                                <div class="flex justify-between items-center pb-2 border-b border-gray-200">
+                                    <span class="font-semibold text-basque-dark">Lundi - Vendredi</span>
+                                    <span class="text-gray-600">12h - 14h30<br>19h - 22h30</span>
+                                </div>
+                                <div class="flex justify-between items-center pb-2 border-b border-gray-200">
+                                    <span class="font-semibold text-basque-dark">Samedi - Dimanche</span>
+                                    <span class="text-gray-600">12h - 15h<br>19h - 23h</span>
+                                </div>
+                            </div>
+                            
+                            <a href="tel:0559232447" class="block w-full bg-basque-red text-white text-center px-8 py-4 rounded-full font-semibold hover:bg-red-700 transition text-lg shadow-lg">
+                                Appeler maintenant
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-basque-dark text-white py-12">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-6xl mx-auto">
+                <div class="grid md:grid-cols-3 gap-8 mb-8">
+                    <div>
+                        <h3 class="text-2xl font-bold mb-4 text-basque-red">La Tantina de Burgos</h3>
+                        <p class="text-gray-300">
+                            Restaurant basque authentique au cœur de Biarritz
+                        </p>
+                    </div>
+                    
+                    <div>
+                        <h4 class="text-lg font-semibold mb-4">Navigation</h4>
+                        <ul class="space-y-2">
+                            <li><a href="#accueil" class="text-gray-300 hover:text-basque-red transition">Accueil</a></li>
+                            <li><a href="#restaurant" class="text-gray-300 hover:text-basque-red transition">Notre Restaurant</a></li>
+                            <li><a href="#specialites" class="text-gray-300 hover:text-basque-red transition">Spécialités</a></li>
+                            <li><a href="#contact" class="text-gray-300 hover:text-basque-red transition">Contact</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div>
+                        <h4 class="text-lg font-semibold mb-4">Contact</h4>
+                        <ul class="space-y-2 text-gray-300">
+                            <li><a href="tel:0559232447" class="hover:text-basque-red transition">05 59 23 24 47</a></li>
+                            <li><a href="mailto:contact@valentinbedague.com" class="hover:text-basque-red transition">contact@valentinbedague.com</a></li>
+                            <li>Biarritz, Pays Basque</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="border-t border-gray-700 pt-8 text-center text-gray-400">
+                    <p>&copy; 2026 La Tantina de Burgos. Tous droits réservés.</p>
+                    <p class="mt-2 text-sm">Site réalisé par <span class="text-basque-red">Maxime Farineau</span> - Développeur Web Full Stack</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
